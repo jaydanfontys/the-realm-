@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Realm of Entertainment</title>
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.184.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.184.0/examples/jsm/"
+      }
+    }
+  </script>
+
+  <link rel="stylesheet" href="/stylesheets/style.css" />
+</head>
+
+<body>
+  <canvas id="backgroundCanvas"></canvas>
+  <canvas id="heroModelsCanvas"></canvas>
+  <canvas id="floatingSectionModelCanvas"></canvas>
+
+  <header class="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-mark">R</span>
+      <span>REALM</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#anime">Anime</a>
+      <a href="#music">Music</a>
+      <a href="#games">Games</a>
+      <a href="#tv">TV Shows</a>
+      <a href="#movies">Movies</a>
+    </nav>
+
+    <button class="menu-btn" id="menuBtn">☰</button>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#anime">Anime</a>
+    <a href="#music">Music</a>
+    <a href="#games">Games</a>
+    <a href="#tv">TV Shows</a>
+    <a href="#movies">Movies</a>
+  </div>
+
+  <main>
+    <section id="home" class="hero-3d section">
+      <div class="hero-center-content reveal">
+        <div class="mini-logo">R</div>
+
+        <p class="hero-kicker">Welcome to the Realm of Entertainment</p>
+
+        <h1>
+          Five worlds. <br />
+          One realm.
+        </h1>
+
+        <p class="hero-text center-text">
+          Explore anime, music, games, TV shows, and movies through one interactive experience.
+          Discover familiar favorites, hidden stories, new sounds, and worlds made for entertainment.
+        </p>
+
+        <div class="hero-actions center-actions">
+          <a href="#anime" class="primary-btn">Start Exploring</a>
+          <button class="secondary-btn" data-modal="intro">View Concept</button>
+        </div>
+      </div>
+
+      <a href="#anime" class="scroll-hint">
+        <span>⌄</span>
+        <span>⌄</span>
+        <small>SCROLL DOWN</small>
+      </a>
+    </section>
+
+    <section id="anime" class="world-section section anime-theme">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Anime World</p>
+
+        <h2>Stories that feel larger than life.</h2>
+
+        <p>
+          Explore anime genres through emotional stories, intense battles,
+          sports rivalries, fantasy worlds, and peaceful slice-of-life moments.
+        </p>
+
+        <button class="primary-btn small-btn" data-modal="anime">Explore Anime</button>
+      </div>
+
+      <div class="feature-panel reveal">
+        <div class="feature-image anime-image">
+          <div class="feature-label">Featured Anime</div>
+          <h3>Eternal Horizon</h3>
+          <p>Action · Fantasy · Adventure</p>
+        </div>
+      </div>
+
+      <div class="genre-grid reveal">
+        <article class="genre-card">
+          <span>⚔</span>
+          <h3>Action</h3>
+          <p>Epic fights, intense scenes, and powerful characters.</p>
+        </article>
+
+        <article class="genre-card">
+          <span>♡</span>
+          <h3>Romance</h3>
+          <p>Emotional stories about love, loss, and connection.</p>
+        </article>
+
+        <article class="genre-card">
+          <span>✧</span>
+          <h3>Fantasy</h3>
+          <p>Magic, myths, monsters, and impossible worlds.</p>
+        </article>
+
+        <article class="genre-card">
+          <span>◌</span>
+          <h3>Sports</h3>
+          <p>Teamwork, rivalries, pressure, and victory.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="music" class="music-premium section">
+      <div class="music-shell reveal">
+        <div class="music-copy">
+          <p class="eyebrow">Music World</p>
+
+          <h2>
+            Sound made <br />
+            visual.
+          </h2>
+
+          <p>
+            Music World turns songs into an interactive visual space. Explore moods,
+            artists, playlists, and sounds through a cinematic interface.
+          </p>
+
+          <div class="music-actions">
+            <button class="primary-btn small-btn" data-modal="music">Explore Music</button>
+            <button class="secondary-btn small-btn">View Playlists</button>
+          </div>
+        </div>
+
+        <div class="music-dashboard">
+          <div class="music-glow-orb"></div>
+
+          <div class="music-main-player">
+            <div class="album-art">
+              <div class="album-ring ring-one"></div>
+              <div class="album-ring ring-two"></div>
+              <div class="album-center">
+                <span>R</span>
+              </div>
+            </div>
+
+            <div class="player-info">
+              <p>Now Playing</p>
+              <h3>Midnight Signals</h3>
+              <span>Nova Lane · Cinematic Synthwave</span>
+            </div>
+
+            <div class="music-progress">
+              <span>01:18</span>
+              <div class="music-progress-bar">
+                <div></div>
+              </div>
+              <span>03:42</span>
+            </div>
+
+            <div class="music-control-row">
+              <button>⏮</button>
+              <button class="music-play-button">▶</button>
+              <button>⏭</button>
+            </div>
+          </div>
+
+          <div class="music-side-panel top-panel">
+            <p>Energy</p>
+            <h4>84%</h4>
+            <span>Late night / cinematic / focused</span>
+          </div>
+
+          <div class="music-side-panel bottom-panel">
+            <p>Featured Mood</p>
+            <h4>Neon Focus</h4>
+            <span>Dark beats for editing, coding, and late-night ideas.</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="music-bottom-grid reveal">
+        <article class="music-tile active-music-tile">
+          <span>01</span>
+          <h3>Synthwave</h3>
+          <p>Retro night drives, neon lights, and cinematic energy.</p>
+        </article>
+
+        <article class="music-tile">
+          <span>02</span>
+          <h3>R&B</h3>
+          <p>Smooth vocals, emotional rhythm, and warm melodies.</p>
+        </article>
+
+        <article class="music-tile">
+          <span>03</span>
+          <h3>Afrobeats</h3>
+          <p>Movement, rhythm, summer energy, and dance-focused sound.</p>
+        </article>
+
+        <article class="music-tile">
+          <span>04</span>
+          <h3>Film Score</h3>
+          <p>Epic soundtracks, emotional strings, and cinematic tension.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="games" class="game-theme section">
+      <div class="game-card-swap-layout reveal">
+        <div class="game-bento-card game-trailer-card">
+          <div class="game-trailer-video">
+            <iframe
+              id="gameBackgroundTrailer"
+              title="Game trailer"
+              src=""
+              allow="autoplay; encrypted-media; picture-in-picture"
+              allowfullscreen>
+            </iframe>
+          </div>
+
+          <div class="game-trailer-fade"></div>
+
+          <div class="game-trailer-content">
+            <p class="eyebrow">Game World</p>
+
+            <h2>
+              Watch it. <br />
+              Feel it.
+            </h2>
+
+            <p>
+              Every game changes the trailer, mood, genre, and information. Select a card below
+              to explore a different game style.
+            </p>
+
+            <button class="primary-btn small-btn" data-modal="games">Explore Games</button>
+          </div>
+        </div>
+
+        <div class="game-info-side">
+          <div class="game-info-header">
+            <div>
+              <p id="gameLabel">Featured Game</p>
+              <h3 id="gameTitle">God of War Ragnarök</h3>
+              <span id="gameGenre">Action · Adventure · Mythology</span>
+            </div>
+
+            <div class="game-swap-buttons">
+              <button class="game-small-arrow" id="prevGame">‹</button>
+              <button class="game-small-arrow" id="nextGame">›</button>
+            </div>
+          </div>
+
+          <p id="gameDescription" class="game-description">
+            A cinematic action-adventure game about Kratos and Atreus travelling through Norse realms.
+          </p>
+
+          <div class="game-info-clean-grid" id="gameInfoCleanGrid"></div>
+        </div>
+      </div>
+
+      <div class="game-select-row reveal" id="gameQuickCards"></div>
+    </section>
+
+    <section id="tv" class="tv-channel-section section">
+      <div class="tv-channel-layout reveal">
+        <div class="tv-copy">
+          <p class="eyebrow">TV Show World</p>
+
+          <h2>
+            Turn it on. <br />
+            Change it.
+          </h2>
+
+          <p>
+            The TV starts off. Use the remote to power it on, then switch channels
+            to explore different shows with trailer previews.
+          </p>
+
+          <button class="primary-btn small-btn" data-modal="tv">Explore TV Shows</button>
+        </div>
+
+        <div class="tv-stage">
+          <div class="tv-model-wrap">
+            <canvas id="tvModelCanvas"></canvas>
+
+            <div class="tv-video-layer" id="tvVideoLayer">
+              <iframe
+                id="tvTrailerFrame"
+                title="TV show trailer"
+                src=""
+                allow="autoplay; encrypted-media; picture-in-picture"
+                allowfullscreen>
+              </iframe>
+
+              <div class="tv-static-overlay" id="tvStaticOverlay"></div>
+
+              <div class="tv-off-screen" id="tvOffScreen">
+                <span>REALM TV</span>
+                <p>Press power</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tv-remote-control">
+            <div class="remote-top">
+              <span>REALM REMOTE</span>
+              <strong>CH <b id="tvChannelNumber">01</b></strong>
+            </div>
+
+            <div class="remote-power-row">
+              <button class="remote-power" id="tvPowerButton">⏻</button>
+            </div>
+
+            <div class="remote-main-buttons">
+              <button id="prevTvShow">‹</button>
+              <button id="nextTvShow">›</button>
+            </div>
+
+            <div class="remote-number-pad">
+              <span>1</span>
+              <span>2</span>
+              <span>3</span>
+              <span>4</span>
+              <span>5</span>
+              <span>6</span>
+              <span>7</span>
+              <span>8</span>
+              <span>9</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tv-info-card">
+          <p id="tvLabel">Featured Series</p>
+          <h3 id="tvTitle">Stranger Things</h3>
+          <span id="tvGenre">Sci-Fi · Mystery · Drama</span>
+
+          <p id="tvDescription">
+            The TV is currently off. Press the power button on the remote to start the channel.
+          </p>
+
+          <div class="tv-detail-grid">
+            <article>
+              <small>About</small>
+              <p id="tvAbout">
+                Turn on the TV to load the show description.
+              </p>
+            </article>
+
+            <article>
+              <small>Why it fits</small>
+              <p id="tvMood">
+                This section is designed like a real channel-switching experience.
+              </p>
+            </article>
+          </div>
+
+          <div class="tv-chip-row" id="tvChipRow"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="movies" class="world-section section movie-theme">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Movie World</p>
+
+        <h2>Every frame tells a story.</h2>
+
+        <p>
+          Movie World focuses on cinematic stories, trailers, genres, and featured films.
+          Explore movies through a clean card-based layout without the projector visual.
+        </p>
+
+        <button class="primary-btn small-btn" data-modal="movies">Explore Movies</button>
+      </div>
+
+      <div class="movie-feature-card reveal">
+        <p>Featured Film</p>
+        <h3>ECLIPSE</h3>
+        <span>Adventure · Mystery · Sci-Fi</span>
+        <button>Watch Trailer</button>
+      </div>
+
+      <div class="genre-grid reveal">
+        <article class="genre-card">
+          <span>✹</span>
+          <h3>Action</h3>
+          <p>Fast, intense, and full of impact.</p>
+        </article>
+
+        <article class="genre-card">
+          <span>♡</span>
+          <h3>Romance</h3>
+          <p>Stories that touch the heart.</p>
+        </article>
+
+        <article class="genre-card">
+          <span>☻</span>
+          <h3>Comedy</h3>
+          <p>Light, funny, and feel-good movies.</p>
+        </article>
+
+        <article class="genre-card">
+          <span>☽</span>
+          <h3>Horror</h3>
+          <p>Fear, tension, darkness, and suspense.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal" id="infoModal">
+    <div class="modal-box">
+      <button class="close-modal" id="closeModal">×</button>
+
+      <p class="eyebrow" id="modalEyebrow">World</p>
+      <h2 id="modalTitle">Title</h2>
+      <p id="modalText">Text</p>
+    </div>
+  </div>
+
+  <script type="module" src="/scripts/script.js"></script>
+</body>
+</html>
